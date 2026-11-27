@@ -19,7 +19,7 @@
 3. [2026-10-18: Oct 18: Modeling the Coaster](#2026-10-18-oct-18-modeling-the-coaster)
 4. [2026-10-18: I decided to take a new approach to modeling the circular path. I tried to set the pattern number to 17 instead of 16, then deleted the last one to prevent the tracks from being out of dimensions, but](#2026-10-18-i-decided-to-take-a-new-approach-to-modeling-the-)
 5. [2026-11-23: I decided to take a different approach for the project. since the previous approach of modeling each part and then assembling them gave me a lot of problems, so this time I modeled the path for the tr](#2026-11-23-i-decided-to-take-a-different-approach-for-the-pr)
-6. [2026-11-27: Next thing I did the track planks. I used the same technique for the rest of the path](#2026-11-27-next-thing-i-did-the-track-planks-i-used-the-same)
+6. [2026-11-24: Next thing I did the track planks. I used the same technique for the rest of the path](#2026-11-24-next-thing-i-did-the-track-planks-i-used-the-same)
 
 ## Design
 
@@ -366,7 +366,7 @@ TL;DR: I faced a lot of problems modeling this.
 
 Total Time Spent: 10h
 
-### 2026-11-27: Next thing I did the track planks. I used the same technique for the rest of the path
+### 2026-11-24: Next thing I did the track planks. I used the same technique for the rest of the path
 
 **4h**
 
