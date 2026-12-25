@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/cmv5t4d2r0kpc01n00hqiz733)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> A Roller Coaster Model inspired by the beautiful art style of Roller Coaster Tycoon 2 (RCT2).
+> Inspired by the charming art style of RollerCoaster Tycoon 2 (RCT2), Timber Topper is a custom-designed roller coaster featuring two side-by-side tracks.
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
