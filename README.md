@@ -2,9 +2,8 @@
 
 A miniature CAD Model of RCT's wooden roller coaster "Timber Topper Track". The model consists of multiple parts that can be used to create other coaster designs, so the track is somewhat customizable. The size of the track was reduced to keep the printing cost down; the full track can still be built with all the parts provided in the repo.
 
-**Some facts about the Model:** The model was done using AUTODESK FUSION 360;
-- First Version: from 415 components & about 40k+ bodies.
-- Final Version: 
+**Some facts about the Model:** The model was done using AUTODESK FUSION 360; made from  1000+ components & about 45k bodies.
+ 
 ## Original Track from RCT 2: 
 
 - https://rctgo.com/downloads/view/timber-toppers.15659
